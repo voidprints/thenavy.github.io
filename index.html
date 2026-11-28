@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071923">
+  <title>Start Your Journey</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Your brand home">
+      <label class="brand-photo-wrap" for="brandPhotoInput" title="Click to change your photo">
+        <img id="brandPhoto" src="logo-placeholder.svg" alt="Your logo or photo">
+        <span class="photo-edit">Change photo</span>
+      </label>
+      <input id="brandPhotoInput" type="file" accept="image/*" hidden>
+      <span class="brand-divider"></span>
+      <span class="brand-tagline">YOUR BRAND<br><strong>YOUR STORY</strong></span>
+    </a>
+
+    <a class="top-cta" href="#contact">START JOURNEY</a>
+    <button class="icon-button search-button" type="button" aria-label="Search">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="20" cy="20" r="13"></circle><path d="m30 30 12 12"></path></svg>
+    </button>
+    <button class="icon-button menu-button" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="menu-panel" id="menuPanel">
+      <a href="#home">Home</a>
+      <a href="#contact">Contact</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <div class="breadcrumb"><a href="#home">Home</a><span>&gt;</span><span>Start</span></div>
+
+  <main id="home" class="main-content">
+    <section class="intro" id="about">
+      <h1>START YOUR<br>JOURNEY</h1>
+      <p>Connect with us to learn more and take the next step on your journey.</p>
+    </section>
+
+    <section class="form-section" id="contact">
+      <h2>HOW CAN WE REACH YOU?</h2>
+      <form id="contactForm">
+        <div class="field">
+          <label for="firstName">First Name</label>
+          <input id="firstName" name="firstName" type="text" placeholder="Your first name" autocomplete="given-name" required>
+        </div>
+        <div class="field">
+          <label for="lastName">Last Name</label>
+          <input id="lastName" name="lastName" type="text" placeholder="Your last name" autocomplete="family-name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email Address</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <input id="phone" name="phone" type="tel" placeholder="Your phone number" autocomplete="tel">
+        </div>
+        <div class="field">
+          <label for="address">Street Address <span class="optional">(optional)</span></label>
+          <input id="address" name="address" type="text" placeholder="Street address" autocomplete="street-address">
+        </div>
+        <button class="submit-button" type="submit">GET CONNECTED <span aria-hidden="true">→</span></button>
+        <p class="form-note">This is a demo form. Connect it to a form service or your own backend to receive submissions.</p>
+        <p class="success-message" id="successMessage" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <aside class="contact-dock" aria-label="Contact shortcuts">
+    <a class="dock-main" href="#contact">GET CONNECTED</a>
+    <a href="tel:" aria-label="Call"><svg viewBox="0 0 48 48"><path d="M13 5 6 11c-2 2 1 11 10 20s18 12 20 10l6-7-11-8-5 5c-4-2-8-6-10-10l5-5z"></path></svg></a>
+    <a href="sms:" aria-label="Text"><svg viewBox="0 0 48 48"><path d="M5 7h38v27H22l-11 8v-8H5z"></path><circle cx="16" cy="20" r="1"></circle><circle cx="24" cy="20" r="1"></circle><circle cx="32" cy="20" r="1"></circle></svg></a>
+    <a href="mailto:" aria-label="Email"><svg viewBox="0 0 48 48"><rect x="4" y="9" width="40" height="30"></rect><path d="m5 11 19 16 19-16"></path></svg></a>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
